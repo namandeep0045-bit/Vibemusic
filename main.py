@@ -130,6 +130,7 @@ async def play(_, message):
     "format": "bestaudio/best",
     "outtmpl": "downloads/%(id)s.%(ext)s",
     "noplaylist": True,
+    "skip_download": True,
     "cookiefile": "cookies.txt",
     "quiet": True,
 }
@@ -146,7 +147,7 @@ async def play(_, message):
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
         info = ydl.extract_info(youtube_url, download=False)
         entry = info
-        "skip_download": True,
+    
         file_path = ydl.prepare_filename(info)
 
         if "requested_downloads" in info:
