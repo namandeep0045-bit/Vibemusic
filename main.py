@@ -143,8 +143,9 @@ async def play(_, message):
     youtube_url = f"https://www.youtube.com/watch?v={video_id}"
 
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-        info = ydl.extract_info(youtube_url, download=True)
+        info = ydl.extract_info(youtube_url, download=False)
         entry = info
+        "skip_download": True,
         file_path = ydl.prepare_filename(info)
 
         if "requested_downloads" in info:
