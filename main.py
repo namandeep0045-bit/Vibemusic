@@ -130,6 +130,7 @@ async def play(_, message):
     "format": "bestaudio/best",
     "outtmpl": "downloads/%(id)s.%(ext)s",
     "noplaylist": True,
+    "cookiefile": "cookies.txt",
     "quiet": True,
 }
     
