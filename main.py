@@ -131,7 +131,7 @@ async def play(_, message):
     "outtmpl": "downloads/%(id)s.%(ext)s",
     "noplaylist": True,
     "skip_download": True,
-    "cookiefile": "cookies.txt",
+    "cookiefile": "/etc/secrets/cookies.txt",
     "quiet": True,
 }
     
